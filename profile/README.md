@@ -57,7 +57,7 @@ Inspired by **Douglas C. Engelbart**'s *Augmenting Human Intellect* (`AUGMENT,39
 - [**GEOMETOR**](https://github.com/geometor) — *Exploring the architecture of all that is* ([geometor.com](https://geometor.com))
 - [**PHOTON platform**](https://github.com/photon-platform) — *Tools for gathering, curating, publishing, and broadcasting knowledge* ([photon-platform.github.io](https://photon-platform.github.io))
 - [**phi ARCHITECT**](https://github.com/phiarchitect) — *Architectural anchors, measured reconstructions, and broadcast worlds* ([phiarchitect.com](https://phiarchitect.com))
-- [**phi-WORKS**](https://github.com/phi-WORKS) — *3D CAD/BIM, DIY fabrication, and habitat operations*
+- [**phi-WORKS**](https://github.com/phi-WORKS) — *3D CAD/BIM, DIY fabrication, and habitat operations* ([phi-works.github.io](https://phi-works.github.io))
 - [**HARMONIC resonance**](https://github.com/harmonic-resonance) — *Musicology, tuning lattices, groove mechanics, and MIDI tooling* ([harmonic-resonance.github.io](https://harmonic-resonance.github.io))
 
 <div align="center">
